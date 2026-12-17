@@ -69,16 +69,99 @@ The reproduction of the paper's own numbers (rows R1-R4) comes first in the tabl
 
 ## Related work
 
-- **"Spokes, not a Ring"** (arXiv 2610.37796) found step-like weekday steering between fitted classes.
-- **Finlayson et al.** (arXiv 2610.04183) describe attracting basins, a plausible mechanism for the snapping.
-- **Kantamneni & Tegmark** (arXiv 2502.00873) patched held-out values with a fitted helix at the operand token.
-- **Feucht et al.** (arXiv 2605.01148) steered cyclic tasks with base-10 Fourier probes.
-- **Sarfati et al.** (arXiv 2602.02315), App. E.4, report that spline interpolation from anchor manifolds fails to match the true centroids. That result is geometric rather than about steering.
+**Number codes (finding 2).**
+- Kantamneni & Tegmark fit a helix with periods 2, 5, 10 and 100 in GPT-J on 80% of values, then patch the remaining values at the operand token. So "periodic fits reach held-out values" is partly anticipated. This repo adds three things: exact top-1 readout at the answer position inside the Manifold Steering pipeline, a lookup baseline, and a capacity control.
+- Periodic, per-digit or base-10 Fourier number codes also appear in Zhou et al., Levy & Geva, Kadlčík et al., Štefánik et al. (whose probes decode held-out numbers), Feucht et al. (in Llama-3.1-8B) and Fu et al.
+- Nikankin et al. describe units-digit and range heuristics. This is the closest mechanism-level precedent for the units-digit charts.
 
-What I believe this repo adds:
+**Steering along fitted manifolds (findings 1 and 3).**
+- Engels et al. intervene along circular day and month features.
+- Bhalla et al. report smooth token-probability changes when interpolating linearly between binned centroids. They fit all bins, which is a setting not tested here. Their result is consistent with the cross-fade.
+- Sarfati et al. (App. E.4) find that adding a spline across one parameter to a spline across another does not reproduce the true centroids of joint values. That is a failure of additive composition across two parameters. It is related to the within-parameter gap here, but not the same thing.
+- Gupta, Fruengel & Heimersheim ("Spokes, not a Ring") find step-like weekday steering between fitted classes.
+- Oozeer et al. propose a legibility metric for steering paths.
+
+**Plateaus and basins (finding 1).** Several papers predict the general phenomenon:
+- output plateaus under numeric edits (Heinzerling & Inui);
+- stable regions of the residual stream (Janiak et al.; Heimersheim & Mendel);
+- attracting basins (Finlayson et al.).
+
+Snapping is an instance of this phenomenon measured on held-out values. It is not a new phenomenon.
+
+**What this repo adds:**
 - held-out-class steering inside the authors' pipeline, scored by exact top-1 readout;
 - the matched comparison of charts fitted on the same anchors;
 - checking the pipeline's validation scores against leave-one-anchor-out.
+
+## References
+
+All papers below were found and read, in full or in part, while checking prior work for these findings. Those not named in the Related work section above are listed for completeness: no claim is made here about how they relate. BibTeX for every entry is in [`references.bib`](references.bib).
+
+**The paper this work builds on**
+
+- Daniel Wurgaft, Can Rager, Matthew Kowal, et al. (2026). Manifold Steering Reveals the Shared Geometry of Neural Network Representation and Behavior. arXiv:2605.05115. COLM 2026. https://arxiv.org/abs/2605.05115
+
+**Number representations and arithmetic**
+
+- Subhash Kantamneni, Max Tegmark (2025). Language Models Use Trigonometry to Do Addition. arXiv:2502.00873. https://arxiv.org/abs/2502.00873
+- Tianyi Zhou, Deqing Fu, Vatsal Sharan, et al. (2024). Pre-trained Large Language Models Use Fourier Features to Compute Addition. arXiv:2406.03445. https://arxiv.org/abs/2406.03445
+- Amit Arnold Levy, Mor Geva (2024). Language Models Encode Numbers Using Digit Representations in Base 10. arXiv:2410.11781. NAACL 2025. https://arxiv.org/abs/2410.11781
+- Marek Kadlčík, Michal Štefánik, Timothee Mickus, et al. (2025). Pre-trained Language Models Learn Remarkably Accurate Representations of Numbers. arXiv:2506.08966. EMNLP 2025. https://arxiv.org/abs/2506.08966
+- Michal Štefánik, Timothee Mickus, Marek Kadlčík, et al. (2025). Language Models Learn Universal Representations of Numbers and Here's Why You Should Care. arXiv:2510.26285. ACL 2026. https://arxiv.org/abs/2510.26285
+- Sheridan Feucht, Tal Haklay, Usha Bhalla, et al. (2026). Arithmetic in the Wild: Llama uses Base-10 Addition to Reason About Cyclic Concepts. arXiv:2605.01148. COLM 2026. https://arxiv.org/abs/2605.01148
+- Yaniv Nikankin, Anja Reusch, Aaron Mueller, et al. (2024). Arithmetic Without Algorithms: Language Models Solve Math With a Bag of Heuristics. arXiv:2410.21272. ICLR 2025. https://arxiv.org/abs/2410.21272
+- Deqing Fu, Tianyi Zhou, Mikhail Belkin, et al. (2026). Convergent Evolution: How Different Language Models Learn Similar Number Representations. arXiv:2604.20817. COLM 2026. https://arxiv.org/abs/2604.20817
+- Fangwei Zhu, Damai Dai, Zhifang Sui (2024). Language Models Encode the Value of Numbers Linearly. arXiv:2401.03735. https://arxiv.org/abs/2401.03735
+- Benjamin Heinzerling, Kentaro Inui (2024). Monotonic Representation of Numeric Properties in Language Models. arXiv:2403.10381. ACL 2024. https://arxiv.org/abs/2403.10381
+- Chunyuan Deng, Zhiqi Li, Roy Xie, et al. (2024). Language Models are Symbolic Learners in Arithmetic. arXiv:2410.15580. TMLR 2026. https://arxiv.org/abs/2410.15580
+- Zhimin Hu, Lanhao Niu, Sashank Varma (2026). The Representational Geometry of Number. arXiv:2602.06843. CogSci 2026. https://arxiv.org/abs/2602.06843
+- Liuyuan Wen, Xun Zhu, Lihao Huang, et al. (2026). The Shape of Addition: Geometric Structures of Arithmetic in Large Language Models. arXiv:2606.03645. ICML 2026. https://arxiv.org/abs/2606.03645
+- Anshul Kumar, Neha Prasad, Manoj Kumar, et al. (2026). Linear Probes to Bayesian Manifolds: Geometry of Arithmetic in Large Language Models. arXiv:2611.12998. https://arxiv.org/abs/2611.12998
+- Oriol Juan Sabater, Alex Ferrando de las Morenas, Pau Rodríguez, et al. (2026). Beyond the Readout: A Latent Numerical Frame Shared Across Modality and Operation. arXiv:2610.37422. https://arxiv.org/abs/2610.37422
+- Sai Sumedh R. Hindupur, Thomas Fel, Demba Ba (2026). On the Dissociation of Order and Identity in Number Manifold Representations. arXiv:2611.36889. NeurIPS 2026 workshop. https://arxiv.org/abs/2611.36889
+
+**Concept manifolds, their geometry and steering along them**
+
+- Joshua Engels, Eric J. Michaud, Isaac Liao, et al. (2024). Not All Language Model Features Are One-Dimensionally Linear. arXiv:2405.14860. ICLR 2025. https://arxiv.org/abs/2405.14860
+- Raphaël Sarfati, Eric Bigelow, Daniel Wurgaft, et al. (2026). The Shape of Beliefs: Geometry, Dynamics, and Interventions along Representation Manifolds of Language Models' Posteriors. arXiv:2602.02315. https://arxiv.org/abs/2602.02315
+- Usha Bhalla, Thomas Fel, Can Rager, et al. (2026). Do Sparse Autoencoders Capture Concept Manifolds? arXiv:2604.28119. https://arxiv.org/abs/2604.28119
+- Diksha Gupta, Rieke Fruengel, Stefan Heimersheim (2026). Spokes, not a Ring: Revisiting the Weekday Manifold in Language Models. arXiv:2610.37796. NeurIPS 2026 workshop. https://arxiv.org/abs/2610.37796
+- Narmeen Oozeer, Shivam Raval, Philip Quirke, et al. (2026). Riemannian-Manifold Steering: Geometry-Aware Generative Autoencoders for Label-Free Steering. arXiv:2605.24942. https://arxiv.org/abs/2605.24942
+- Wes Gurnee, Emmanuel Ameisen, Isaac Kauvar, et al. (2026). When Models Manipulate Manifolds: The Geometry of a Counting Task. arXiv:2601.04480. https://arxiv.org/abs/2601.04480
+- Sai Sumedh R. Hindupur, Hadas Orgad, Thomas Fel, et al. (2026). When Models Don't Manipulate Manifolds: The Geometry of a Comparison Task. arXiv:2609.37680. https://arxiv.org/abs/2609.37680
+- Alexander Modell, Patrick Rubin-Delanchy, Nick Whiteley (2025). The Origins of Representation Manifolds in Large Language Models. arXiv:2505.18235. https://arxiv.org/abs/2505.18235
+- Alexander Modell (2026). Probing for Representation Manifolds in Superposition. arXiv:2605.18537. https://arxiv.org/abs/2605.18537
+- Federico Tiblias, Irina Bigoulaeva, Jingcheng Niu, et al. (2025). Hypothesis-Driven Feature Manifold Analysis in LLMs via Supervised Multi-Dimensional Scaling. arXiv:2510.01025. TMLR 2026. https://arxiv.org/abs/2510.01025
+- Core Francisco Park, Andrew Lee, Ekdeep Singh Lubana, et al. (2024). ICLR: In-Context Learning of Representations. arXiv:2501.00070. ICLR 2025. https://arxiv.org/abs/2501.00070
+- Elad David, Max Fomin (2026). Context Is King: How In-Context Specification Shapes the Geometry of Concepts. arXiv:2607.24425. https://arxiv.org/abs/2607.24425
+- Dhruva Karkada, Daniel J. Korchinski, Andres Nava, et al. (2026). Symmetry in language statistics shapes the geometry of model representations. arXiv:2602.15029. ICML 2026. https://arxiv.org/abs/2602.15029
+- Saksham Bassi, Sharvi Tomar (2026). Geometry of Ordinal Representations in Language Models. arXiv:2607.04167. Mechanistic Interpretability Workshop, ICML 2026. https://arxiv.org/abs/2607.04167
+- Nishit Singh (2026). Emergent Ordinal Geometry in Transformers Trained on Local Comparisons. arXiv:2606.01269. https://arxiv.org/abs/2606.01269
+- Jingmin An, Wei Liu, Qian Wang, et al. (2026). Time Travel Engine: A Shared Latent Chronological Manifold Enables Historical Navigation in Large Language Models. arXiv:2601.06437. Findings of EMNLP 2026, as "Time Travel Engine: Ordered Temporal Geometry Enables Era-Level Historical Steering in Large Language Models". https://arxiv.org/abs/2601.06437
+- Vansh Gupta, Justin Shenk (2026). Time in the Residual Stream: How Language Models Encode Temporal Horizon. arXiv:2611.37970. https://arxiv.org/abs/2611.37970
+- Zhaofeng Wu, Xinyan Velocity Yu, Dani Yogatama, et al. (2024). The Semantic Hub Hypothesis: Language Models Share Semantic Representations Across Languages and Modalities. arXiv:2411.04986. ICLR 2025. https://arxiv.org/abs/2411.04986
+- Yuqi Wu, Shengming Zhao, Jie Chen (2026). When Is a Steerable Concept Representation Real? Measurement Confounds in a Cross-Family Audit of Neuroscience Parallels in LLMs. arXiv:2608.08159. https://arxiv.org/abs/2608.08159
+
+**Steering methods**
+
+- Zejia You, Chunyuan Deng, Hanjie Chen (2026). Spherical Steering: Geometry-Aware Activation Rotation for Language Models. arXiv:2602.08169. ICML 2026. https://arxiv.org/abs/2602.08169
+- Shivam Raval, Hae Jin Song, Linlin Wu, et al. (2026). Curveball Steering: The Right Direction To Steer Isn't Always Linear. arXiv:2603.09313. https://arxiv.org/abs/2603.09313
+- Sihan Wang, Jiayi Zhao, Qingyan Cao, et al. (2026). FishBack: Pullback Fisher Geometry for Optimal Activation Steering in Transformers. arXiv:2605.17231. https://arxiv.org/abs/2605.17231
+- Jiaqian Li, Yanshu Li, Kuan-Hao Huang (2026). Steering Vector Fields for Context-Aware Inference-Time Control in Large Language Models. arXiv:2602.01654. EMNLP 2026. https://arxiv.org/abs/2602.01654
+
+**Stable regions, plateaus and basins in activation space**
+
+- Jett Janiak, Jacek Karwowski, Chatrik Singh Mangat, et al. (2024). Characterizing stable regions in the residual stream of LLMs. arXiv:2409.17113. SciForDL workshop, NeurIPS 2024. https://arxiv.org/abs/2409.17113
+- Stefan Heimersheim, Jake Mendel (2024). [Interim research report] Activation plateaus & sensitive directions in GPT2. AI Alignment Forum. https://www.alignmentforum.org/posts/LajDyGyiyX8DNNsuF
+- Matthew Finlayson, Francisco Pernice, Eric Todd, et al. (2026). Language Model Activations Inhabit Privileged Error-Correcting Basins. arXiv:2610.04183. https://arxiv.org/abs/2610.04183
+- Benjamin Heinzerling, Kentaro Inui (2026). Linear? Representation? Hypothesis? arXiv:2612.06321. https://arxiv.org/abs/2612.06321
+## Acknowledgments
+
+Thanks to Daniel Wurgaft and co-authors for releasing [causalab](https://github.com/goodfire-ai/causalab) with the configurations behind their paper. Most experiments here run on top of it. This work started as a course project for COMP 640 at Rice University.
+
+## Citation
+
+If this repository is useful to you, please cite it via GitHub's "Cite this repository" button (from [`CITATION.cff`](CITATION.cff)), and cite the original Manifold Steering paper.
 
 ## Repository layout
 
@@ -90,6 +173,8 @@ code/pipeline_runs/      shell scripts that ran the causalab pipeline on the pod
 code/readouts/           scripts that turned the raw pipeline outputs into the readouts
 code/own_harness/        the self-contained re-implementation ("own" rows) and its readouts
 code/loao/               leave-one-anchor-out calibration (row 3b): scripts, intermediate JSON, analyze_out.txt
+references.bib           BibTeX for every paper in the References section
+CITATION.cff             how to cite this repository
 ```
 
 ## Where each number comes from

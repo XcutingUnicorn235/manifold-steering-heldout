@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below, and also cite the original Manifold Steering paper."
+title: "Steering to held-out classes with Manifold Steering"
+authors:
+  - family-names: Liu
+    given-names: Runhua
+    affiliation: Rice University
+type: software
+license: MIT
+repository-code: "https://github.com/XcutingUnicorn235/manifold-steering-heldout"
+date-released: 2026-12-16
+references:
+  - type: article
+    title: "Manifold Steering Reveals the Shared Geometry of Neural Network Representation and Behavior"
+    authors:
+      - family-names: Wurgaft
+        given-names: Daniel
+      - name: "et al."
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2605.05115"
+    url: "https://arxiv.org/abs/2605.05115"
