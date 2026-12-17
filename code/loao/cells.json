@@ -1,0 +1,2734 @@
+[
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18:llama:spline",
+"chart": "spline",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18:llama:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.003537735849056604
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18:llama:auto8",
+"chart": "auto8",
+"loao": 0.9545454545454545,
+"loao_nn": 0.9727272727272727,
+"exact": 0.8985849056603774
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18:llama:wrong8",
+"chart": "wrong8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.008254716981132075
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18:llama:nodec",
+"chart": "nodec",
+"loao": 0.0,
+"loao_nn": 0.004545454545454545,
+"exact": 0.02358490566037736
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18:llama:gp",
+"chart": "gp",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.01650943396226415
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18:llama:lookup",
+"chart": "lookup",
+"loao": 0.8454545454545455,
+"loao_nn": 0.8454545454545455,
+"exact": 0.7735849056603774
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18:olmo:spline",
+"chart": "spline",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18:olmo:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18:olmo:auto8",
+"chart": "auto8",
+"loao": 1.0,
+"loao_nn": 1.0,
+"exact": 0.9917452830188679
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18:olmo:wrong8",
+"chart": "wrong8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.007075471698113208
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18:olmo:nodec",
+"chart": "nodec",
+"loao": 0.00909090909090909,
+"loao_nn": 0.00909090909090909,
+"exact": 0.04245283018867924
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18:olmo:gp",
+"chart": "gp",
+"loao": 0.004545454545454545,
+"loao_nn": 0.004545454545454545,
+"exact": 0.014150943396226415
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18:olmo:lookup",
+"chart": "lookup",
+"loao": 1.0,
+"loao_nn": 1.0,
+"exact": 0.9882075471698113
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18P:llama:d10",
+"chart": "d10",
+"loao": 0.8727272727272727,
+"loao_nn": 0.8818181818181816,
+"exact": 0.8655660377358491
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18P:llama:d5",
+"chart": "d5",
+"loao": 0.759090909090909,
+"loao_nn": 0.7863636363636364,
+"exact": 0.7240566037735849
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18P:llama:d3",
+"chart": "d3",
+"loao": 0.8136363636363637,
+"loao_nn": 0.8454545454545455,
+"exact": 0.8030660377358491
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18P:llama:d25",
+"chart": "d25",
+"loao": 0.8363636363636363,
+"loao_nn": 0.8363636363636363,
+"exact": 0.6721698113207547
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18P:llama:d2",
+"chart": "d2",
+"loao": 0.85,
+"loao_nn": 0.8545454545454547,
+"exact": 0.6898584905660378
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r18P:llama:dall",
+"chart": "dall",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.012971698113207548
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18P:olmo:d10",
+"chart": "d10",
+"loao": 0.8636363636363636,
+"loao_nn": 0.8863636363636364,
+"exact": 0.9858490566037735
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18P:olmo:d5",
+"chart": "d5",
+"loao": 0.7272727272727273,
+"loao_nn": 0.7272727272727273,
+"exact": 0.8915094339622641
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18P:olmo:d3",
+"chart": "d3",
+"loao": 1.0,
+"loao_nn": 1.0,
+"exact": 0.9799528301886793
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18P:olmo:d25",
+"chart": "d25",
+"loao": 1.0,
+"loao_nn": 1.0,
+"exact": 0.9162735849056604
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18P:olmo:d2",
+"chart": "d2",
+"loao": 0.8681818181818182,
+"loao_nn": 0.8727272727272727,
+"exact": 0.7004716981132075
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r18P:olmo:dall",
+"chart": "dall",
+"loao": 0.01818181818181818,
+"loao_nn": 0.01818181818181818,
+"exact": 0.01650943396226415
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r17:llama:auto8",
+"chart": "auto8",
+"loao": 0.9227272727272728,
+"loao_nn": 0.9363636363636363,
+"exact": 0.8943965517241379
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r17:llama:lookup",
+"chart": "lookup",
+"loao": 0.8318181818181818,
+"loao_nn": 0.8181818181818181,
+"exact": 0.7769396551724138
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r17:llama:helix",
+"chart": "helix",
+"loao": 0.5318181818181819,
+"loao_nn": 0.5318181818181819,
+"exact": 0.37823275862068967
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r17:llama:wrong8",
+"chart": "wrong8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.00646551724137931
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:r17:llama:spline",
+"chart": "spline",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r17:olmo:auto8",
+"chart": "auto8",
+"loao": 0.9954545454545455,
+"loao_nn": 0.9954545454545455,
+"exact": 0.9881465517241379
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r17:olmo:lookup",
+"chart": "lookup",
+"loao": 0.9954545454545455,
+"loao_nn": 0.9954545454545455,
+"exact": 0.9795258620689655
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r17:olmo:helix",
+"chart": "helix",
+"loao": 0.9954545454545455,
+"loao_nn": 0.9954545454545455,
+"exact": 0.6821120689655172
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r17:olmo:wrong8",
+"chart": "wrong8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0021551724137931034
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:r17:olmo:spline",
+"chart": "spline",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:fx1:llama:smooth",
+"chart": "smooth",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.01939655172413793
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:fx1:llama:f10",
+"chart": "f10",
+"loao": 0.8318181818181818,
+"loao_nn": 0.8181818181818181,
+"exact": 0.7704741379310345
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:fx1:llama:lk100",
+"chart": "lk100",
+"loao": 0.7863636363636364,
+"loao_nn": 0.7727272727272727,
+"exact": 0.8071120689655172
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:fx1:llama:dec",
+"chart": "dec",
+"loao": 0.8,
+"loao_nn": 0.7909090909090908,
+"exact": 0.7489224137931034
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:fx1:llama:lklong",
+"chart": "lklong",
+"loao": 0.9454545454545455,
+"loao_nn": 0.9454545454545455,
+"exact": 0.9256465517241379
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:fx1:olmo:smooth",
+"chart": "smooth",
+"loao": 0.00909090909090909,
+"loao_nn": 0.00909090909090909,
+"exact": 0.007543103448275862
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:fx1:olmo:f10",
+"chart": "f10",
+"loao": 0.9954545454545455,
+"loao_nn": 0.9954545454545455,
+"exact": 0.9773706896551724
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:fx1:olmo:lk100",
+"chart": "lk100",
+"loao": 0.9954545454545455,
+"loao_nn": 0.9954545454545455,
+"exact": 0.978448275862069
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:fx1:olmo:dec",
+"chart": "dec",
+"loao": 1.0,
+"loao_nn": 0.9954545454545455,
+"exact": 0.9892241379310345
+},
+{
+"stratum": "A",
+"cluster": "age|olmo",
+"name": "A:fx1:olmo:lklong",
+"chart": "lklong",
+"loao": 0.9954545454545455,
+"loao_nn": 0.990909090909091,
+"exact": 0.9806034482758621
+},
+{
+"stratum": "A",
+"cluster": "age|llama",
+"name": "A:g14:llama:shuf8",
+"chart": "shuf8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.008223684210526315
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg2:auto8",
+"chart": "auto8",
+"loao": 1.0,
+"loao_nn": 1.0,
+"exact": 0.0375
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg2:lookup",
+"chart": "lookup",
+"loao": 0.9090909090909091,
+"loao_nn": 0.9772727272727273,
+"exact": 0.09027777777777778
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg2:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.04722222222222222
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:reg3:auto8",
+"chart": "auto8",
+"loao": 0.034482758620689655,
+"loao_nn": 0.034482758620689655,
+"exact": 0.0125
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:reg3:lookup",
+"chart": "lookup",
+"loao": 0.13793103448275862,
+"loao_nn": 0.20689655172413793,
+"exact": 0.028125
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:reg3:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg4:auto8",
+"chart": "auto8",
+"loao": 0.7272727272727273,
+"loao_nn": 0.8181818181818182,
+"exact": 0.05783582089552239
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg4:lookup",
+"chart": "lookup",
+"loao": 0.5,
+"loao_nn": 0.5909090909090909,
+"exact": 0.054104477611940295
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg4:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0018656716417910447
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg5:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0026041666666666665
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg5:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.004340277777777778
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg5:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0078125
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg7:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.004058441558441558
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg7:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0008116883116883117
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:reg7:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand15_s1:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.001644736842105263
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand15_s1:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0024671052631578946
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand15_s1:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand15_s2:auto8",
+"chart": "auto8",
+"loao": 0.07692307692307693,
+"loao_nn": 0.07692307692307693,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand15_s2:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.001644736842105263
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand15_s2:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand15_s3:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0008223684210526315
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand15_s3:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.005756578947368421
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand15_s3:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand20_s1:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand20_s1:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.007042253521126761
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand20_s1:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand20_s2:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand20_s2:lookup",
+"chart": "lookup",
+"loao": 0.05555555555555555,
+"loao_nn": 0.05555555555555555,
+"exact": 0.01936619718309859
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand20_s2:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0008802816901408451
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand20_s3:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.002640845070422535
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand20_s3:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.023767605633802816
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:rand20_s3:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0008802816901408451
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand30_s1:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0030737704918032786
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand30_s1:lookup",
+"chart": "lookup",
+"loao": 0.2857142857142857,
+"loao_nn": 0.35714285714285715,
+"exact": 0.2551229508196721
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand30_s1:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand30_s2:auto8",
+"chart": "auto8",
+"loao": 0.17857142857142858,
+"loao_nn": 0.35714285714285715,
+"exact": 0.06659836065573771
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand30_s2:lookup",
+"chart": "lookup",
+"loao": 0.5,
+"loao_nn": 0.5,
+"exact": 0.18954918032786885
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand30_s2:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand30_s3:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0030737704918032786
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand30_s3:lookup",
+"chart": "lookup",
+"loao": 0.17857142857142858,
+"loao_nn": 0.17857142857142858,
+"exact": 0.039959016393442626
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand30_s3:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0010245901639344263
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand46_s1:auto8",
+"chart": "auto8",
+"loao": 0.9318181818181818,
+"loao_nn": 0.9318181818181818,
+"exact": 0.7819444444444444
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand46_s1:lookup",
+"chart": "lookup",
+"loao": 0.8181818181818182,
+"loao_nn": 0.7954545454545454,
+"exact": 0.5138888888888888
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand46_s1:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand46_s2:auto8",
+"chart": "auto8",
+"loao": 0.9772727272727273,
+"loao_nn": 0.9772727272727273,
+"exact": 0.7388888888888889
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand46_s2:lookup",
+"chart": "lookup",
+"loao": 0.8636363636363636,
+"loao_nn": 0.8636363636363636,
+"exact": 0.5263888888888889
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand46_s2:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand46_s3:auto8",
+"chart": "auto8",
+"loao": 0.7272727272727273,
+"loao_nn": 0.75,
+"exact": 0.27361111111111114
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand46_s3:lookup",
+"chart": "lookup",
+"loao": 0.7954545454545454,
+"loao_nn": 0.7954545454545454,
+"exact": 0.5513888888888889
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:rand46_s3:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:jit3_s1:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0031779661016949155
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:jit3_s1:lookup",
+"chart": "lookup",
+"loao": 0.26666666666666666,
+"loao_nn": 0.26666666666666666,
+"exact": 0.3707627118644068
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:jit3_s1:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:jit3_s2:auto8",
+"chart": "auto8",
+"loao": 0.13333333333333333,
+"loao_nn": 0.1,
+"exact": 0.03072033898305085
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:jit3_s2:lookup",
+"chart": "lookup",
+"loao": 0.5333333333333333,
+"loao_nn": 0.4666666666666667,
+"exact": 0.2817796610169492
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:jit3_s2:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:jit5_s1:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0017605633802816902
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:jit5_s1:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0008802816901408451
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:jit5_s1:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:jit5_s2:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0008802816901408451
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:jit5_s2:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.00528169014084507
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:jit5_s2:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:cop3u7:auto8",
+"chart": "auto8",
+"loao": 0.9487179487179487,
+"loao_nn": 0.9487179487179487,
+"exact": 0.68875
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:cop3u7:lookup",
+"chart": "lookup",
+"loao": 0.8205128205128205,
+"loao_nn": 0.8205128205128205,
+"exact": 0.75
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:cop3u7:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:cop4u9:auto8",
+"chart": "auto8",
+"loao": 0.4,
+"loao_nn": 0.3333333333333333,
+"exact": 0.00423728813559322
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:cop4u9:lookup",
+"chart": "lookup",
+"loao": 0.4666666666666667,
+"loao_nn": 0.5333333333333333,
+"exact": 0.1864406779661017
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I20:cop4u9:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:greedy15:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.001644736842105263
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:greedy15:lookup",
+"chart": "lookup",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.004934210526315789
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:greedy15:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:greedy20:auto8",
+"chart": "auto8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0017605633802816902
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:greedy20:lookup",
+"chart": "lookup",
+"loao": 0.6666666666666666,
+"loao_nn": 0.6111111111111112,
+"exact": 0.0994718309859155
+},
+{
+"stratum": "F",
+"cluster": "age|llama",
+"name": "B:I20:greedy20:chord",
+"chart": "chord",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|full",
+"chart": "auto8|full",
+"loao": 0.9272727272727274,
+"loao_nn": 0.9363636363636363,
+"exact": 0.8954741379310345,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|refit|10",
+"chart": "auto8|refit|10",
+"loao": 0.790909090909091,
+"loao_nn": 0.8,
+"exact": 0.8211206896551724,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|refit|2",
+"chart": "auto8|refit|2",
+"loao": 0.8318181818181818,
+"loao_nn": 0.8272727272727272,
+"exact": 0.65625,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|refit|2.5",
+"chart": "auto8|refit|2.5",
+"loao": 0.7818181818181817,
+"loao_nn": 0.7545454545454545,
+"exact": 0.5883620689655172,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|refit|3.33",
+"chart": "auto8|refit|3.33",
+"loao": 0.8409090909090909,
+"loao_nn": 0.8465909090909092,
+"exact": 0.7853260869565217,
+"nseeds": 4
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|refit|5",
+"chart": "auto8|refit|5",
+"loao": 0.7181818181818181,
+"loao_nn": 0.7000000000000001,
+"exact": 0.6099137931034483,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|refit|all",
+"chart": "auto8|refit|all",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.005387931034482759,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|refit|dec",
+"chart": "auto8|refit|dec",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.00646551724137931,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|refit|long",
+"chart": "auto8|refit|long",
+"loao": 0.8,
+"loao_nn": 0.790909090909091,
+"exact": 0.7252155172413793,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|zero|10",
+"chart": "auto8|zero|10",
+"loao": 0.8818181818181818,
+"loao_nn": 0.8863636363636364,
+"exact": 0.8405172413793104,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|zero|2",
+"chart": "auto8|zero|2",
+"loao": 0.8863636363636364,
+"loao_nn": 0.9045454545454545,
+"exact": 0.7898706896551724,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|zero|2.5",
+"chart": "auto8|zero|2.5",
+"loao": 0.8590909090909091,
+"loao_nn": 0.8636363636363636,
+"exact": 0.7586206896551724,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|zero|3.33",
+"chart": "auto8|zero|3.33",
+"loao": 0.8977272727272728,
+"loao_nn": 0.9090909090909091,
+"exact": 0.8478260869565217,
+"nseeds": 4
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|zero|5",
+"chart": "auto8|zero|5",
+"loao": 0.8227272727272726,
+"loao_nn": 0.8181818181818181,
+"exact": 0.728448275862069,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|zero|all",
+"chart": "auto8|zero|all",
+"loao": 0.01818181818181818,
+"loao_nn": 0.01818181818181818,
+"exact": 0.008620689655172414,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|zero|dec",
+"chart": "auto8|zero|dec",
+"loao": 0.14090909090909093,
+"loao_nn": 0.13636363636363638,
+"exact": 0.04956896551724138,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:auto8|zero|long",
+"chart": "auto8|zero|long",
+"loao": 0.35,
+"loao_nn": 0.34545454545454546,
+"exact": 0.13469827586206898,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|full",
+"chart": "f10|full",
+"loao": 0.8363636363636363,
+"loao_nn": 0.8181818181818181,
+"exact": 0.7435344827586207,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|refit|10",
+"chart": "f10|refit|10",
+"loao": 0.6954545454545454,
+"loao_nn": 0.6863636363636363,
+"exact": 0.625,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|refit|2",
+"chart": "f10|refit|2",
+"loao": 0.7727272727272727,
+"loao_nn": 0.7681818181818182,
+"exact": 0.6077586206896551,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|refit|2.5",
+"chart": "f10|refit|2.5",
+"loao": 0.7318181818181818,
+"loao_nn": 0.7272727272727273,
+"exact": 0.6077586206896551,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|refit|3.33",
+"chart": "f10|refit|3.33",
+"loao": 0.7454545454545455,
+"loao_nn": 0.7454545454545455,
+"exact": 0.6961206896551724,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|refit|5",
+"chart": "f10|refit|5",
+"loao": 0.7045454545454545,
+"loao_nn": 0.7,
+"exact": 0.5431034482758621,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|refit|all",
+"chart": "f10|refit|all",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.005387931034482759,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|refit|dec",
+"chart": "f10|refit|dec",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.005387931034482759,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|zero|10",
+"chart": "f10|zero|10",
+"loao": 0.7727272727272727,
+"loao_nn": 0.7681818181818182,
+"exact": 0.6594827586206896,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|zero|2",
+"chart": "f10|zero|2",
+"loao": 0.8136363636363637,
+"loao_nn": 0.8,
+"exact": 0.7047413793103449,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|zero|2.5",
+"chart": "f10|zero|2.5",
+"loao": 0.7681818181818182,
+"loao_nn": 0.7636363636363637,
+"exact": 0.7316810344827587,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|zero|3.33",
+"chart": "f10|zero|3.33",
+"loao": 0.8,
+"loao_nn": 0.7954545454545455,
+"exact": 0.7521551724137931,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|zero|5",
+"chart": "f10|zero|5",
+"loao": 0.8045454545454545,
+"loao_nn": 0.7999999999999999,
+"exact": 0.6454741379310345,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|zero|all",
+"chart": "f10|zero|all",
+"loao": 0.08181818181818182,
+"loao_nn": 0.08181818181818182,
+"exact": 0.03987068965517242,
+"nseeds": 5
+},
+{
+"stratum": "B",
+"cluster": "age|llama",
+"name": "B:I08:f10|zero|dec",
+"chart": "f10|zero|dec",
+"loao": 0.08181818181818182,
+"loao_nn": 0.08181818181818182,
+"exact": 0.03987068965517242,
+"nseeds": 5
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L28:chord",
+"chart": "chord",
+"loao": 0.004395604395604396,
+"loao_nn": 0.004395604395604396,
+"exact": 0.0
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L28:spline",
+"chart": "spline",
+"loao": 0.028571428571428567,
+"loao_nn": 0.028571428571428567,
+"exact": 0.0
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L28:cyc8",
+"chart": "cyc8",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.013461538461538462
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L28:chats",
+"chart": "chats",
+"loao": 0.021978021978021976,
+"loao_nn": 0.013186813186813187,
+"exact": 0.011538461538461539
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L28:cwrong",
+"chart": "cwrong",
+"loao": 0.002197802197802198,
+"loao_nn": 0.002197802197802198,
+"exact": 0.0
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L20:chord",
+"chart": "chord",
+"loao": 0.05274725274725274,
+"loao_nn": 0.05274725274725274,
+"exact": 0.0
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L20:spline",
+"chart": "spline",
+"loao": 0.22417582417582418,
+"loao_nn": 0.22417582417582418,
+"exact": 0.0
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L20:cyc8",
+"chart": "cyc8",
+"loao": 0.017582417582417582,
+"loao_nn": 0.18241758241758244,
+"exact": 0.075
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L20:chats",
+"chart": "chats",
+"loao": 0.23736263736263735,
+"loao_nn": 0.6747252747252748,
+"exact": 0.17403846153846153
+},
+{
+"stratum": "C",
+"cluster": "months|llama",
+"name": "C:months:L20:cwrong",
+"chart": "cwrong",
+"loao": 0.07032967032967033,
+"loao_nn": 0.13846153846153844,
+"exact": 0.007692307692307693
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:rf",
+"chart": "rf",
+"loao": 0.8550000000000001,
+"loao_nn": 0.8550000000000001,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:rfi",
+"chart": "rfi",
+"loao": 0.8550000000000001,
+"loao_nn": 0.8550000000000001,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:root",
+"chart": "root",
+"loao": 0.015000000000000003,
+"loao_nn": 0.015000000000000003,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:form",
+"chart": "form",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:fakeform",
+"chart": "fakeform",
+"loao": 0.02,
+"loao_nn": 0.02,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:fakeroot",
+"chart": "fakeroot",
+"loao": 0.01,
+"loao_nn": 0.01,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:fakeboth",
+"chart": "fakeboth",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:gp2d",
+"chart": "gp2d",
+"loao": 0.045,
+"loao_nn": 0.045,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:spline_rm",
+"chart": "spline_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:spline_fm",
+"chart": "spline_fm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L16:chord_fm",
+"chart": "chord_fm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:rf",
+"chart": "rf",
+"loao": 0.8550000000000001,
+"loao_nn": 0.8550000000000001,
+"exact": 0.095
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:rfi",
+"chart": "rfi",
+"loao": 0.8550000000000001,
+"loao_nn": 0.8550000000000001,
+"exact": 0.0934375
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:root",
+"chart": "root",
+"loao": 0.01,
+"loao_nn": 0.01,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:form",
+"chart": "form",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:fakeform",
+"chart": "fakeform",
+"loao": 0.01,
+"loao_nn": 0.01,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:fakeroot",
+"chart": "fakeroot",
+"loao": 0.01,
+"loao_nn": 0.01,
+"exact": 0.0003125
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:fakeboth",
+"chart": "fakeboth",
+"loao": 0.005,
+"loao_nn": 0.005,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:gp2d",
+"chart": "gp2d",
+"loao": 0.03,
+"loao_nn": 0.03,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:spline_rm",
+"chart": "spline_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.000625
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:spline_fm",
+"chart": "spline_fm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "verb|llama",
+"name": "D:verb:L20:chord_fm",
+"chart": "chord_fm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:rf",
+"chart": "rf",
+"loao": 0.86,
+"loao_nn": 0.86,
+"exact": 1.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:rfi",
+"chart": "rfi",
+"loao": 0.8550000000000001,
+"loao_nn": 0.8550000000000001,
+"exact": 1.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:root",
+"chart": "root",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:form",
+"chart": "form",
+"loao": 0.02,
+"loao_nn": 0.02,
+"exact": 0.0009375
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:fakeform",
+"chart": "fakeform",
+"loao": 0.02,
+"loao_nn": 0.02,
+"exact": 0.03875
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:fakeroot",
+"chart": "fakeroot",
+"loao": 0.034999999999999996,
+"loao_nn": 0.034999999999999996,
+"exact": 0.0121875
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:fakeboth",
+"chart": "fakeboth",
+"loao": 0.015000000000000003,
+"loao_nn": 0.015000000000000003,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:gp2d",
+"chart": "gp2d",
+"loao": 0.030000000000000006,
+"loao_nn": 0.030000000000000006,
+"exact": 0.0440625
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:spline_rm",
+"chart": "spline_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:spline_fm",
+"chart": "spline_fm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.000625
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L24:chord_fm",
+"chart": "chord_fm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:rf",
+"chart": "rf",
+"loao": 0.86,
+"loao_nn": 0.86,
+"exact": 1.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:rfi",
+"chart": "rfi",
+"loao": 0.8550000000000001,
+"loao_nn": 0.8550000000000001,
+"exact": 1.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:root",
+"chart": "root",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.000625
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:form",
+"chart": "form",
+"loao": 0.01,
+"loao_nn": 0.01,
+"exact": 0.0025
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:fakeform",
+"chart": "fakeform",
+"loao": 0.01,
+"loao_nn": 0.01,
+"exact": 0.040625
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:fakeroot",
+"chart": "fakeroot",
+"loao": 0.039999999999999994,
+"loao_nn": 0.039999999999999994,
+"exact": 0.01125
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:fakeboth",
+"chart": "fakeboth",
+"loao": 0.02,
+"loao_nn": 0.02,
+"exact": 0.0059375
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:gp2d",
+"chart": "gp2d",
+"loao": 0.065,
+"loao_nn": 0.065,
+"exact": 0.0484375
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:spline_rm",
+"chart": "spline_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:spline_fm",
+"chart": "spline_fm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0003125
+},
+{
+"stratum": "D",
+"cluster": "verb|llama",
+"name": "D:verb:L28:chord_fm",
+"chart": "chord_fm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:rc",
+"chart": "rc",
+"loao": 0.5857142857142856,
+"loao_nn": 0.5857142857142856,
+"exact": 1.0
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:row",
+"chart": "row",
+"loao": 0.007142857142857143,
+"loao_nn": 0.007142857142857143,
+"exact": 0.008189655172413794
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:col",
+"chart": "col",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0017241379310344827
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:fakecol",
+"chart": "fakecol",
+"loao": 0.09285714285714285,
+"loao_nn": 0.09285714285714285,
+"exact": 0.10043103448275863
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:fakerow",
+"chart": "fakerow",
+"loao": 0.007142857142857143,
+"loao_nn": 0.007142857142857143,
+"exact": 0.016810344827586206
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:fakeboth",
+"chart": "fakeboth",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0017241379310344827
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:gp2d",
+"chart": "gp2d",
+"loao": 0.03571428571428571,
+"loao_nn": 0.03571428571428571,
+"exact": 0.046120689655172416
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:spline_rm",
+"chart": "spline_rm",
+"loao": 0.02142857142857143,
+"loao_nn": 0.02142857142857143,
+"exact": 0.01163793103448276
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:spline_cm",
+"chart": "spline_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L24:chord_cm",
+"chart": "chord_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:rc",
+"chart": "rc",
+"loao": 0.5928571428571429,
+"loao_nn": 0.5928571428571429,
+"exact": 1.0
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:row",
+"chart": "row",
+"loao": 0.03571428571428571,
+"loao_nn": 0.03571428571428571,
+"exact": 0.006896551724137931
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:col",
+"chart": "col",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0047413793103448275
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:fakecol",
+"chart": "fakecol",
+"loao": 0.06428571428571428,
+"loao_nn": 0.06428571428571428,
+"exact": 0.06163793103448276
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:fakerow",
+"chart": "fakerow",
+"loao": 0.02857142857142857,
+"loao_nn": 0.02857142857142857,
+"exact": 0.01896551724137931
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:fakeboth",
+"chart": "fakeboth",
+"loao": 0.007142857142857143,
+"loao_nn": 0.007142857142857143,
+"exact": 0.00646551724137931
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:gp2d",
+"chart": "gp2d",
+"loao": 0.03571428571428571,
+"loao_nn": 0.03571428571428571,
+"exact": 0.052155172413793104
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:spline_rm",
+"chart": "spline_rm",
+"loao": 0.014285714285714285,
+"loao_nn": 0.014285714285714285,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:spline_cm",
+"chart": "spline_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "adjective|llama",
+"name": "D:adjective:L28:chord_cm",
+"chart": "chord_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:rc",
+"chart": "rc",
+"loao": 0.5760000000000001,
+"loao_nn": 0.5760000000000001,
+"exact": 0.9254807692307693
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:row",
+"chart": "row",
+"loao": 0.032,
+"loao_nn": 0.032,
+"exact": 0.027884615384615386
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:col",
+"chart": "col",
+"loao": 0.008,
+"loao_nn": 0.008,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:fakecol",
+"chart": "fakecol",
+"loao": 0.024,
+"loao_nn": 0.024,
+"exact": 0.006730769230769231
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:fakerow",
+"chart": "fakerow",
+"loao": 0.008,
+"loao_nn": 0.008,
+"exact": 0.03365384615384615
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:fakeboth",
+"chart": "fakeboth",
+"loao": 0.024,
+"loao_nn": 0.024,
+"exact": 0.0057692307692307696
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:gp2d",
+"chart": "gp2d",
+"loao": 0.064,
+"loao_nn": 0.064,
+"exact": 0.04423076923076923
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:spline_rm",
+"chart": "spline_rm",
+"loao": 0.008,
+"loao_nn": 0.008,
+"exact": 0.015384615384615385
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:spline_cm",
+"chart": "spline_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.019230769230769232
+},
+{
+"stratum": "D",
+"cluster": "country|llama",
+"name": "D:country:L24:chord_cm",
+"chart": "chord_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:rc",
+"chart": "rc",
+"loao": 0.4,
+"loao_nn": 0.4,
+"exact": 0.3317307692307692
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:row",
+"chart": "row",
+"loao": 0.032,
+"loao_nn": 0.032,
+"exact": 0.010096153846153847
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:col",
+"chart": "col",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0014423076923076924
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:fakecol",
+"chart": "fakecol",
+"loao": 0.032,
+"loao_nn": 0.032,
+"exact": 0.008653846153846154
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:fakerow",
+"chart": "fakerow",
+"loao": 0.008,
+"loao_nn": 0.008,
+"exact": 0.016346153846153847
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:fakeboth",
+"chart": "fakeboth",
+"loao": 0.024,
+"loao_nn": 0.024,
+"exact": 0.0028846153846153848
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:gp2d",
+"chart": "gp2d",
+"loao": 0.04,
+"loao_nn": 0.04,
+"exact": 0.023076923076923078
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:spline_rm",
+"chart": "spline_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0057692307692307696
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:spline_cm",
+"chart": "spline_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.010576923076923078
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L28:chord_cm",
+"chart": "chord_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:rc",
+"chart": "rc",
+"loao": 0.32,
+"loao_nn": 0.32,
+"exact": 0.3173076923076923
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:row",
+"chart": "row",
+"loao": 0.032,
+"loao_nn": 0.032,
+"exact": 0.0028846153846153848
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:col",
+"chart": "col",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.008173076923076924
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:fakecol",
+"chart": "fakecol",
+"loao": 0.032,
+"loao_nn": 0.032,
+"exact": 0.0004807692307692308
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:fakerow",
+"chart": "fakerow",
+"loao": 0.008,
+"loao_nn": 0.008,
+"exact": 0.012980769230769231
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:fakeboth",
+"chart": "fakeboth",
+"loao": 0.032,
+"loao_nn": 0.032,
+"exact": 0.0014423076923076924
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:gp2d",
+"chart": "gp2d",
+"loao": 0.008,
+"loao_nn": 0.008,
+"exact": 0.023557692307692307
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:spline_rm",
+"chart": "spline_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.007211538461538462
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:spline_cm",
+"chart": "spline_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.009615384615384616
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L30:chord_cm",
+"chart": "chord_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:rc",
+"chart": "rc",
+"loao": 0.42400000000000004,
+"loao_nn": 0.42400000000000004,
+"exact": 0.5403846153846154
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:row",
+"chart": "row",
+"loao": 0.04,
+"loao_nn": 0.04,
+"exact": 0.020192307692307693
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:col",
+"chart": "col",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.007211538461538462
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:fakecol",
+"chart": "fakecol",
+"loao": 0.008,
+"loao_nn": 0.008,
+"exact": 0.008653846153846154
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:fakerow",
+"chart": "fakerow",
+"loao": 0.008,
+"loao_nn": 0.008,
+"exact": 0.032692307692307694
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:fakeboth",
+"chart": "fakeboth",
+"loao": 0.008,
+"loao_nn": 0.008,
+"exact": 0.0057692307692307696
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:gp2d",
+"chart": "gp2d",
+"loao": 0.024,
+"loao_nn": 0.024,
+"exact": 0.027403846153846154
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:spline_rm",
+"chart": "spline_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.022596153846153846
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:spline_cm",
+"chart": "spline_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.015384615384615385
+},
+{
+"stratum": "F",
+"cluster": "country|llama",
+"name": "D:country:L31:chord_cm",
+"chart": "chord_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:rc",
+"chart": "rc",
+"loao": 0.8388888888888889,
+"loao_nn": 0.8388888888888889,
+"exact": 0.9996527777777777
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:row",
+"chart": "row",
+"loao": 0.005555555555555555,
+"loao_nn": 0.005555555555555555,
+"exact": 0.001736111111111111
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:col",
+"chart": "col",
+"loao": 0.01111111111111111,
+"loao_nn": 0.01111111111111111,
+"exact": 0.010069444444444445
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:fakecol",
+"chart": "fakecol",
+"loao": 0.05,
+"loao_nn": 0.05,
+"exact": 0.033680555555555554
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:fakerow",
+"chart": "fakerow",
+"loao": 0.05,
+"loao_nn": 0.05,
+"exact": 0.009722222222222222
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:fakeboth",
+"chart": "fakeboth",
+"loao": 0.02222222222222222,
+"loao_nn": 0.02222222222222222,
+"exact": 0.0125
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:gp2d",
+"chart": "gp2d",
+"loao": 0.03888888888888889,
+"loao_nn": 0.03888888888888889,
+"exact": 0.04479166666666667
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:spline_rm",
+"chart": "spline_rm",
+"loao": 0.005555555555555555,
+"loao_nn": 0.005555555555555555,
+"exact": 0.022569444444444444
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:spline_cm",
+"chart": "spline_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.00034722222222222224
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.005555555555555556
+},
+{
+"stratum": "D",
+"cluster": "translate|llama",
+"name": "D:translate:L24:chord_cm",
+"chart": "chord_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.00034722222222222224
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:rc",
+"chart": "rc",
+"loao": 0.8333333333333333,
+"loao_nn": 0.8333333333333333,
+"exact": 0.6079861111111111
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:row",
+"chart": "row",
+"loao": 0.005555555555555555,
+"loao_nn": 0.005555555555555555,
+"exact": 0.003125
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:col",
+"chart": "col",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.018055555555555554
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:fakecol",
+"chart": "fakecol",
+"loao": 0.016666666666666666,
+"loao_nn": 0.016666666666666666,
+"exact": 0.012847222222222222
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:fakerow",
+"chart": "fakerow",
+"loao": 0.02777777777777778,
+"loao_nn": 0.02777777777777778,
+"exact": 0.01840277777777778
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:fakeboth",
+"chart": "fakeboth",
+"loao": 0.016666666666666666,
+"loao_nn": 0.016666666666666666,
+"exact": 0.014583333333333334
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:gp2d",
+"chart": "gp2d",
+"loao": 0.02222222222222222,
+"loao_nn": 0.02222222222222222,
+"exact": 0.015625
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:spline_rm",
+"chart": "spline_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0045138888888888885
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:spline_cm",
+"chart": "spline_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.00034722222222222224
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:chord_rm",
+"chart": "chord_rm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.001388888888888889
+},
+{
+"stratum": "F",
+"cluster": "translate|llama",
+"name": "D:translate:L28:chord_cm",
+"chart": "chord_cm",
+"loao": 0.0,
+"loao_nn": 0.0,
+"exact": 0.0006944444444444445
+}
+]

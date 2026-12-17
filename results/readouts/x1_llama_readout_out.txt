@@ -1,0 +1,14 @@
+===== x1 llama L28
+afit6_auto8      seeds 5 cells  69 prompts 16  exact 0.854  value [0.789, 0.903]  prompt [0.794, 0.908]  crossed [0.769, 0.932]  anchor 0.03
+afit6_cent       seeds 5 cells  69 prompts 16  exact 0.937  value [0.874, 0.976]  prompt [0.908, 0.958]  crossed [0.867, 0.987]  anchor 0.03
+afit6_spline     seeds 5 cells  69 prompts 16  exact 0.005  value [0.000, 0.013]  prompt [0.000, 0.010]  crossed [0.000, 0.017]  anchor 0.98
+afit6_wrong8     seeds 5 cells  69 prompts 16  exact 0.010  value [0.003, 0.019]  prompt [0.004, 0.017]  crossed [0.000, 0.026]  anchor 0.87
+afit9_helix      seeds 5 cells  69 prompts 16  exact 0.395  value [0.307, 0.487]  prompt [0.347, 0.438]  crossed [0.294, 0.501]  anchor 0.38
+afit9_lookup     seeds 5 cells  69 prompts 16  exact 0.757  value [0.677, 0.825]  prompt [0.693, 0.815]  crossed [0.652, 0.853]  anchor 0.03
+chord            seeds 5 cells  69 prompts 16  exact 0.007  value [0.000, 0.016]  prompt [0.002, 0.014]  crossed [0.000, 0.023]  anchor 0.94
+   paired afit6_auto8 - afit6_cent       -0.082  value [-0.115, -0.053]  crossed [-0.136, -0.039]
+   paired afit6_auto8 - afit6_spline     +0.850  value [+0.790, +0.899]  crossed [+0.760, +0.931]
+   paired afit6_auto8 - afit6_wrong8     +0.844  value [+0.779, +0.895]  crossed [+0.757, +0.924]
+   paired afit6_auto8 - afit9_helix      +0.459  value [+0.375, +0.540]  crossed [+0.368, +0.548]
+   paired afit6_auto8 - afit9_lookup     +0.097  value [+0.046, +0.150]  crossed [+0.041, +0.156]
+   paired afit6_auto8 - chord            +0.847  value [+0.783, +0.899]  crossed [+0.755, +0.926]

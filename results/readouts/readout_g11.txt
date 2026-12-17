@@ -1,0 +1,2 @@
+# G11 months pullback (Llama L28, authors default pullback, 25 pairs, k_opt 32); source pulled_fx5/g11/ofx5_g11_months/pullback/pca_k64/L28_last_token/spline_s0.0/result/metrics/path_recapitulation_k32.json
+months pullback R^2 0.567 (se 0.055); linear R^2 0.321 (se 0.047); pairs 25; pullback > linear in 21/25 pairs

@@ -1,0 +1,38 @@
+## pulled/rp640ms/artifacts_repro_backup/natural_domains_arithmetic/llama31_8b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result
+geometric           n=50 all 0.323 (metrics.json 0.32336753606796265) | first 21 (centroid pairs) 0.321 | rest (29, extras) 0.325
+geometric_geodesic  n=50 all 0.661 (metrics.json 0.6612191796302795) | first 21 (centroid pairs) 0.604 | rest (29, extras) 0.703
+linear              n=50 all 1.399 (metrics.json 1.3987698554992676) | first 21 (centroid pairs) 0.923 | rest (29, extras) 1.743
+linear   _geodesic  n=50 all 5.864 (metrics.json 5.864285469055176) | first 21 (centroid pairs) 4.624 | rest (29, extras) 6.762
+## pulled/rp640ms/causalab/artifacts/natural_domains_arithmetic/llama31_8b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result
+geometric           n=50 all 0.323 (metrics.json 0.32336753606796265) | first 21 (centroid pairs) 0.321 | rest (29, extras) 0.325
+geometric_geodesic  n=50 all 0.661 (metrics.json 0.6612191796302795) | first 21 (centroid pairs) 0.604 | rest (29, extras) 0.703
+linear              n=50 all 1.399 (metrics.json 1.3987698554992676) | first 21 (centroid pairs) 0.923 | rest (29, extras) 1.743
+linear   _geodesic  n=50 all 5.864 (metrics.json 5.864285469055176) | first 21 (centroid pairs) 4.624 | rest (29, extras) 6.762
+## pulled2/r2a/causalab/artifacts/natural_domains_arithmetic/llama31_8b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result
+geometric           n=50 all 0.323 (metrics.json 0.32336753606796265) | first 21 (centroid pairs) 0.321 | rest (29, extras) 0.325
+geometric_geodesic  n=50 all 0.661 (metrics.json 0.6612191796302795) | first 21 (centroid pairs) 0.604 | rest (29, extras) 0.703
+linear              n=50 all 1.399 (metrics.json 1.3987698554992676) | first 21 (centroid pairs) 0.923 | rest (29, extras) 1.743
+linear   _geodesic  n=50 all 5.864 (metrics.json 5.864285469055176) | first 21 (centroid pairs) 4.624 | rest (29, extras) 6.762
+## pulled2/r2e/causalab/artifacts/natural_domains_arithmetic/llama31_8b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result
+geometric           n=50 all 0.323 (metrics.json 0.32336753606796265) | first 21 (centroid pairs) 0.321 | rest (29, extras) 0.325
+geometric_geodesic  n=50 all 0.661 (metrics.json 0.6612191796302795) | first 21 (centroid pairs) 0.604 | rest (29, extras) 0.703
+linear              n=50 all 1.399 (metrics.json 1.3987698554992676) | first 21 (centroid pairs) 0.923 | rest (29, extras) 1.743
+linear   _geodesic  n=50 all 5.864 (metrics.json 5.864285469055176) | first 21 (centroid pairs) 4.624 | rest (29, extras) 6.762
+## pulled3/r3/artifacts/natural_domains_arithmetic/llama31_8b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result
+geometric           n=50 all 0.323 (metrics.json 0.32336753606796265) | first 21 (centroid pairs) 0.321 | rest (29, extras) 0.325
+geometric_geodesic  n=50 all 0.661 (metrics.json 0.6612191796302795) | first 21 (centroid pairs) 0.604 | rest (29, extras) 0.703
+linear              n=50 all 1.399 (metrics.json 1.3987698554992676) | first 21 (centroid pairs) 0.923 | rest (29, extras) 1.743
+linear   _geodesic  n=50 all 5.864 (metrics.json 5.864285469055176) | first 21 (centroid pairs) 4.624 | rest (29, extras) 6.762
+## pulled4/t1/artifacts/natural_domains_arithmetic/llama31_8b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result
+## pulled5/e2/causalab/artifacts/natural_domains_arithmetic/llama31_8b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result
+## pulled_final/o_ag_poly/causalab/artifacts/natural_domains_arithmetic/llama31_8b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result
+geometric           n=50 all 0.323 (metrics.json 0.32336753606796265) | first 21 (centroid pairs) 0.321 | rest (29, extras) 0.325
+geometric_geodesic  n=50 all 0.661 (metrics.json 0.6612191796302795) | first 21 (centroid pairs) 0.604 | rest (29, extras) 0.703
+linear              n=50 all 1.399 (metrics.json 1.3987698554992676) | first 21 (centroid pairs) 0.923 | rest (29, extras) 1.743
+linear   _geodesic  n=50 all 5.864 (metrics.json 5.864285469055176) | first 21 (centroid pairs) 4.624 | rest (29, extras) 6.762
+## pulled_final/o_grA_tp/causalab/artifacts/natural_domains_arithmetic/olmo2_7b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result
+geometric           n=50 all 1.204 (metrics.json 1.2039142847061157) | first 21 (centroid pairs) 1.166 | rest (29, extras) 1.231
+geometric_geodesic  n=50 all 2.084 (metrics.json 2.0838563442230225) | first 21 (centroid pairs) 1.724 | rest (29, extras) 2.344
+linear              n=50 all 0.695 (metrics.json 0.6953620314598083) | first 21 (centroid pairs) 0.700 | rest (29, extras) 0.692
+linear   _geodesic  n=50 all 1.000 (metrics.json 0.9999732971191406) | first 21 (centroid pairs) 0.957 | rest (29, extras) 1.031
+## pulled_prof/weekdays/out_prof/artifacts/natural_domains_arithmetic/llama31_8b/weekdays/path_steering/pca_k64/L28_last_token/spline_s0.0/result

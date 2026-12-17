@@ -1,0 +1,111 @@
+PRIMARY (A+B+C+D, nested LOAO): n 193 cells (65 with exact >= .5), 7 clusters: AUROC 0.999 [0.999, 1.000], Spearman 0.894 [0.646, 0.930]
+E1 SUCCESS; E2 SUCCESS
+S4 same cells, NON-nested LOAO: n 193 cells (65 with exact >= .5), 7 clusters: AUROC 0.999 [0.991, 1.000], Spearman 0.898 [0.665, 0.935]
+S1 age only (A+B): n 115 cells (57 with exact >= .5), 2 clusters: AUROC 0.999 [0.999, 1.000], Spearman 0.938 [0.885, 0.938] | non-nested AUROC/Spearman 0.998 / 0.943
+S1 numeric (A+B+C): n 125 cells (57 with exact >= .5), 3 clusters: AUROC 0.999 [0.999, 1.000], Spearman 0.920 [0.071, 0.941] (AUROC draws dropped: 78) | non-nested AUROC/Spearman 0.998 / 0.926
+S5 A: n 47 cells (27 with exact >= .5), 2 clusters: AUROC 1.000 [1.000, 1.000], Spearman 0.912 [0.885, 0.912] | non-nested AUROC/Spearman 1.000 / 0.917
+S5 B: n 68 cells (30 with exact >= .5), 1 clusters: AUROC 0.997, Spearman 0.939 | non-nested AUROC/Spearman 0.996 / 0.945
+S5 B I20: n 36 cells (7 with exact >= .5), 1 clusters: AUROC 1.000, Spearman 0.941 | non-nested AUROC/Spearman 1.000 / 0.940
+S5 B I08: n 32 cells (23 with exact >= .5), 1 clusters: AUROC 1.000, Spearman 0.920 | non-nested AUROC/Spearman 1.000 / 0.936
+S5 C months: n 10 cells (0 with exact >= .5), 1 clusters: AUROC nan, Spearman 0.071 | non-nested AUROC/Spearman nan / 0.291
+S5 D grids: n 68 cells (8 with exact >= .5), 4 clusters: AUROC 1.000 [1.000, 1.000], Spearman 0.845 [0.733, 0.884] | non-nested AUROC/Spearman 1.000 / 0.845
+S2 intermediate (exact in [.10, .90]): n 55 cells (45 with exact >= .5), 4 clusters: AUROC 0.992 [0.990, 1.000], Spearman 0.680 [-0.412, 1.000] (AUROC draws dropped: 119)
+S3 rule LOAO >= .50: sensitivity 1.000 (65/65), specificity 0.969 (124/128), accuracy 0.979
+  false certifications (LOAO >= .5, exact < .5): A:r17:llama:helix (LOAO 0.53, exact 0.378); B:I20:rand30_s2:lookup (LOAO 0.50, exact 0.190); B:I20:rand46_s3:auto8 (LOAO 0.73, exact 0.274); B:I20:jit3_s2:lookup (LOAO 0.53, exact 0.282)
+  misses (LOAO < .5, exact >= .5): 
+S7 LOAO in [0, 0.25): n 119, mean exact 0.014, share exact >= .5 0.000
+S7 LOAO in [0.25, 0.5): n 5, mean exact 0.190, share exact >= .5 0.000
+S7 LOAO in [0.5, 0.75): n 13, mean exact 0.617, share exact >= .5 0.692
+S7 LOAO in [0.75, 1]: n 56, mean exact 0.809, share exact >= .5 1.000
+S6 failed-gate stratum (descriptive): n 107 cells (2 with exact >= .5), 4 clusters: AUROC 0.929, Spearman 0.427
+grid 'auto' (non-nested structure choice, gate-passing): n 6 cells (6 with exact >= .5), 4 clusters: AUROC nan, Spearman 0.514
+age-cell detail (nested / non-nested LOAO, exact):
+  A:r18:llama:spline                 0.000 / 0.000  exact 0.000
+  A:r18:llama:chord                  0.000 / 0.000  exact 0.004
+  A:r18:llama:auto8                  0.955 / 0.973  exact 0.899
+  A:r18:llama:wrong8                 0.000 / 0.000  exact 0.008
+  A:r18:llama:nodec                  0.000 / 0.005  exact 0.024
+  A:r18:llama:gp                     0.000 / 0.000  exact 0.017
+  A:r18:llama:lookup                 0.845 / 0.845  exact 0.774
+  A:r18:olmo:spline                  0.000 / 0.000  exact 0.000
+  A:r18:olmo:chord                   0.000 / 0.000  exact 0.000
+  A:r18:olmo:auto8                   1.000 / 1.000  exact 0.992
+  A:r18:olmo:wrong8                  0.000 / 0.000  exact 0.007
+  A:r18:olmo:nodec                   0.009 / 0.009  exact 0.042
+  A:r18:olmo:gp                      0.005 / 0.005  exact 0.014
+  A:r18:olmo:lookup                  1.000 / 1.000  exact 0.988
+  A:r18P:llama:d10                   0.873 / 0.882  exact 0.866
+  A:r18P:llama:d5                    0.759 / 0.786  exact 0.724
+  A:r18P:llama:d3                    0.814 / 0.845  exact 0.803
+  A:r18P:llama:d25                   0.836 / 0.836  exact 0.672
+  A:r18P:llama:d2                    0.850 / 0.855  exact 0.690
+  A:r18P:llama:dall                  0.000 / 0.000  exact 0.013
+  A:r18P:olmo:d10                    0.864 / 0.886  exact 0.986
+  A:r18P:olmo:d5                     0.727 / 0.727  exact 0.892
+  A:r18P:olmo:d3                     1.000 / 1.000  exact 0.980
+  A:r18P:olmo:d25                    1.000 / 1.000  exact 0.916
+  A:r18P:olmo:d2                     0.868 / 0.873  exact 0.700
+  A:r18P:olmo:dall                   0.018 / 0.018  exact 0.017
+  A:r17:llama:auto8                  0.923 / 0.936  exact 0.894
+  A:r17:llama:lookup                 0.832 / 0.818  exact 0.777
+  A:r17:llama:helix                  0.532 / 0.532  exact 0.378
+  A:r17:llama:wrong8                 0.000 / 0.000  exact 0.006
+  A:r17:llama:spline                 0.000 / 0.000  exact 0.000
+  A:r17:olmo:auto8                   0.995 / 0.995  exact 0.988
+  A:r17:olmo:lookup                  0.995 / 0.995  exact 0.980
+  A:r17:olmo:helix                   0.995 / 0.995  exact 0.682
+  A:r17:olmo:wrong8                  0.000 / 0.000  exact 0.002
+  A:r17:olmo:spline                  0.000 / 0.000  exact 0.000
+  A:fx1:llama:smooth                 0.000 / 0.000  exact 0.019
+  A:fx1:llama:f10                    0.832 / 0.818  exact 0.770
+  A:fx1:llama:lk100                  0.786 / 0.773  exact 0.807
+  A:fx1:llama:dec                    0.800 / 0.791  exact 0.749
+  A:fx1:llama:lklong                 0.945 / 0.945  exact 0.926
+  A:fx1:olmo:smooth                  0.009 / 0.009  exact 0.008
+  A:fx1:olmo:f10                     0.995 / 0.995  exact 0.977
+  A:fx1:olmo:lk100                   0.995 / 0.995  exact 0.978
+  A:fx1:olmo:dec                     1.000 / 0.995  exact 0.989
+  A:fx1:olmo:lklong                  0.995 / 0.991  exact 0.981
+  A:g14:llama:shuf8                  0.000 / 0.000  exact 0.008
+  B:I08:auto8|full                   0.927 / 0.936  exact 0.895
+  B:I08:auto8|refit|10               0.791 / 0.800  exact 0.821
+  B:I08:auto8|refit|2                0.832 / 0.827  exact 0.656
+  B:I08:auto8|refit|2.5              0.782 / 0.755  exact 0.588
+  B:I08:auto8|refit|3.33             0.841 / 0.847  exact 0.785
+  B:I08:auto8|refit|5                0.718 / 0.700  exact 0.610
+  B:I08:auto8|refit|all              0.000 / 0.000  exact 0.005
+  B:I08:auto8|refit|dec              0.000 / 0.000  exact 0.006
+  B:I08:auto8|refit|long             0.800 / 0.791  exact 0.725
+  B:I08:auto8|zero|10                0.882 / 0.886  exact 0.841
+  B:I08:auto8|zero|2                 0.886 / 0.905  exact 0.790
+  B:I08:auto8|zero|2.5               0.859 / 0.864  exact 0.759
+  B:I08:auto8|zero|3.33              0.898 / 0.909  exact 0.848
+  B:I08:auto8|zero|5                 0.823 / 0.818  exact 0.728
+  B:I08:auto8|zero|all               0.018 / 0.018  exact 0.009
+  B:I08:auto8|zero|dec               0.141 / 0.136  exact 0.050
+  B:I08:auto8|zero|long              0.350 / 0.345  exact 0.135
+  B:I08:f10|full                     0.836 / 0.818  exact 0.744
+  B:I08:f10|refit|10                 0.695 / 0.686  exact 0.625
+  B:I08:f10|refit|2                  0.773 / 0.768  exact 0.608
+  B:I08:f10|refit|2.5                0.732 / 0.727  exact 0.608
+  B:I08:f10|refit|3.33               0.745 / 0.745  exact 0.696
+  B:I08:f10|refit|5                  0.705 / 0.700  exact 0.543
+  B:I08:f10|refit|all                0.000 / 0.000  exact 0.005
+  B:I08:f10|refit|dec                0.000 / 0.000  exact 0.005
+  B:I08:f10|zero|10                  0.773 / 0.768  exact 0.659
+  B:I08:f10|zero|2                   0.814 / 0.800  exact 0.705
+  B:I08:f10|zero|2.5                 0.768 / 0.764  exact 0.732
+  B:I08:f10|zero|3.33                0.800 / 0.795  exact 0.752
+  B:I08:f10|zero|5                   0.805 / 0.800  exact 0.645
+  B:I08:f10|zero|all                 0.082 / 0.082  exact 0.040
+  B:I08:f10|zero|dec                 0.082 / 0.082  exact 0.040
+  C:months:L28:chord                 0.004 / 0.004  exact 0.000
+  C:months:L28:spline                0.029 / 0.029  exact 0.000
+  C:months:L28:cyc8                  0.000 / 0.000  exact 0.013
+  C:months:L28:chats                 0.022 / 0.013  exact 0.012
+  C:months:L28:cwrong                0.002 / 0.002  exact 0.000
+  C:months:L20:chord                 0.053 / 0.053  exact 0.000
+  C:months:L20:spline                0.224 / 0.224  exact 0.000
+  C:months:L20:cyc8                  0.018 / 0.182  exact 0.075
+  C:months:L20:chats                 0.237 / 0.675  exact 0.174
+  C:months:L20:cwrong                0.070 / 0.138  exact 0.008

@@ -1,0 +1,68 @@
+##### a dense
+spline: pairs 53  mean max_step p(held-out) 0.035  median 0.032  frac pairs max>0.2 0.00
+   step       0     4     7     8     9    12    16
+   p_low 0.767 0.708 0.491 0.388 0.286 0.079 0.016
+   p_held 0.018 0.025 0.033 0.034 0.033 0.027 0.020
+   p_up 0.009 0.060 0.248 0.347 0.450 0.685 0.761
+chord: pairs 53  mean max_step p(held-out) 0.043  median 0.040  frac pairs max>0.2 0.00
+   step       0     4     7     8     9    12    16
+   p_low 0.767 0.680 0.476 0.381 0.285 0.087 0.016
+   p_held 0.018 0.030 0.041 0.042 0.042 0.033 0.020
+   p_up 0.009 0.057 0.217 0.307 0.404 0.643 0.761
+gp: pairs 53  mean max_step p(held-out) 0.059  median 0.054  frac pairs max>0.2 0.00
+   step       0     4     7     8     9    12    16
+   p_low 0.767 0.290 0.258 0.245 0.230 0.185 0.016
+   p_held 0.018 0.053 0.056 0.057 0.057 0.057 0.020
+   p_up 0.009 0.136 0.180 0.194 0.209 0.245 0.761
+auto8: pairs 53  mean max_step p(held-out) 0.401  median 0.417  frac pairs max>0.2 1.00
+   step       0     4     7     8     9    12    16
+   p_low 0.767 0.375 0.092 0.062 0.047 0.032 0.016
+   p_held 0.018 0.197 0.388 0.396 0.380 0.174 0.020
+   p_up 0.009 0.028 0.047 0.064 0.099 0.403 0.761
+cent: pairs 53  mean max_step p(held-out) 0.566  median 0.576  frac pairs max>0.2 1.00
+   step       0     4     7     8     9    12    16
+   p_low 0.767 0.499 0.119 0.065 0.061 0.040 0.016
+   p_held 0.018 0.188 0.515 0.566 0.513 0.183 0.020
+   p_up 0.009 0.029 0.054 0.060 0.112 0.495 0.761
+##### a mix
+spline: mean TV(step, best mixture of endpoints) 0.050; at middle steps 7-9 0.082; E[value]-E0 along path (steps 0,4,8,12,16): 0.00 -0.11 -0.05 1.20 1.88
+chord: mean TV(step, best mixture of endpoints) 0.059; at middle steps 7-9 0.102; E[value]-E0 along path (steps 0,4,8,12,16): 0.00 -0.28 -0.33 1.00 1.88
+auto8: mean TV(step, best mixture of endpoints) 0.396; at middle steps 7-9 0.644; E[value]-E0 along path (steps 0,4,8,12,16): 0.00 -1.37 -1.44 -0.31 1.88
+cent: mean TV(step, best mixture of endpoints) 0.311; at middle steps 7-9 0.629; E[value]-E0 along path (steps 0,4,8,12,16): 0.00 -0.89 -0.41 0.26 1.88
+#### a mix2
+spline: middle steps 6-10: TV to best ARITHMETIC mixture 0.078; to best GEOMETRIC (log-linear) mixture 0.167; p(held-out): observed 0.033, arith-pred 0.019, geo-pred 0.036
+chord: middle steps 6-10: TV to best ARITHMETIC mixture 0.097; to best GEOMETRIC (log-linear) mixture 0.153; p(held-out): observed 0.041, arith-pred 0.019, geo-pred 0.039
+##### b dense
+spline: pairs 53  mean max_step p(held-out) 0.030  median 0.027  frac pairs max>0.2 0.00
+   step       0     4     7     8     9    12    16
+   p_low 0.796 0.738 0.497 0.378 0.262 0.059 0.012
+   p_held 0.015 0.020 0.027 0.028 0.028 0.022 0.017
+   p_up 0.009 0.049 0.238 0.347 0.464 0.711 0.788
+chord: pairs 53  mean max_step p(held-out) 0.043  median 0.041  frac pairs max>0.2 0.00
+   step       0     4     7     8     9    12    16
+   p_low 0.796 0.684 0.456 0.352 0.252 0.069 0.012
+   p_held 0.015 0.028 0.041 0.042 0.042 0.030 0.017
+   p_up 0.009 0.050 0.203 0.294 0.396 0.644 0.788
+gp: pairs 53  mean max_step p(held-out) 0.059  median 0.058  frac pairs max>0.2 0.00
+   step       0     4     7     8     9    12    16
+   p_low 0.796 0.245 0.212 0.199 0.184 0.142 0.012
+   p_held 0.015 0.054 0.057 0.057 0.057 0.057 0.017
+   p_up 0.009 0.114 0.154 0.168 0.182 0.218 0.788
+auto8: pairs 53  mean max_step p(held-out) 0.659  median 0.671  frac pairs max>0.2 1.00
+   step       0     4     7     8     9    12    16
+   p_low 0.796 0.438 0.050 0.028 0.019 0.014 0.012
+   p_held 0.015 0.257 0.636 0.656 0.643 0.306 0.017
+   p_up 0.009 0.017 0.021 0.029 0.048 0.379 0.788
+cent: pairs 53  mean max_step p(held-out) 0.713  median 0.718  frac pairs max>0.2 1.00
+   step       0     4     7     8     9    12    16
+   p_low 0.796 0.401 0.047 0.022 0.026 0.031 0.012
+   p_held 0.015 0.261 0.658 0.713 0.664 0.282 0.017
+   p_up 0.009 0.029 0.027 0.024 0.047 0.376 0.788
+##### b mix
+spline: mean TV(step, best mixture of endpoints) 0.061; at middle steps 7-9 0.112; E[value]-E0 along path (steps 0,4,8,12,16): 0.00 0.06 0.17 1.01 1.63
+chord: mean TV(step, best mixture of endpoints) 0.094; at middle steps 7-9 0.168; E[value]-E0 along path (steps 0,4,8,12,16): 0.00 -0.13 0.05 0.88 1.63
+auto8: mean TV(step, best mixture of endpoints) 0.440; at middle steps 7-9 0.797; E[value]-E0 along path (steps 0,4,8,12,16): 0.00 -0.10 0.80 0.68 1.63
+cent: mean TV(step, best mixture of endpoints) 0.436; at middle steps 7-9 0.794; E[value]-E0 along path (steps 0,4,8,12,16): 0.00 -0.18 0.95 0.69 1.63
+#### b mix2
+spline: middle steps 6-10: TV to best ARITHMETIC mixture 0.105; to best GEOMETRIC (log-linear) mixture 0.138; p(held-out): observed 0.027, arith-pred 0.016, geo-pred 0.036
+chord: middle steps 6-10: TV to best ARITHMETIC mixture 0.158; to best GEOMETRIC (log-linear) mixture 0.090; p(held-out): observed 0.040, arith-pred 0.016, geo-pred 0.041

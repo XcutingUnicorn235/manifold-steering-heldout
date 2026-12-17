@@ -1,0 +1,6 @@
+## months
+afit6_auto8      cells   8 seeds ['5', '6', '7', '8', '9'] classes 5  exact 0.164 crossed [0.037, 0.306]  top-1 = an anchor 0.609
+afit6_cent       cells   8 seeds ['5', '6', '7', '8', '9'] classes 5  exact 0.867 crossed [0.587, 0.994]  top-1 = an anchor 0.086
+afit6_cwrong8    cells   8 seeds ['5', '6', '7', '8', '9'] classes 5  exact 0.070 crossed [0.009, 0.161]  top-1 = an anchor 0.234
+afit6_cyc8       cells   8 seeds ['5', '6', '7', '8', '9'] classes 5  exact 0.156 crossed [0.062, 0.260]  top-1 = an anchor 0.125
+afit6_spline     cells   8 seeds ['5', '6', '7', '8', '9'] classes 5  exact 0.008 crossed [0.000, 0.042]  top-1 = an anchor 0.492

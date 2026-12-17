@@ -1,0 +1,30 @@
+## olmo-r17: exact held-out at the middle step
+r17:afit6_auto8        cells  58 seeds ['5', '6', '7', '8', '9']  0.988  value [0.979, 0.996]  prompt [0.978, 0.997]  crossed [0.971, 0.999]
+r17:afit6_cent         cells  58 seeds ['5', '6', '7', '8', '9']  0.994  value [0.988, 0.998]  prompt [0.984, 1.000]  crossed [0.980, 1.000]
+r17:afit6_spline       cells  58 seeds ['5', '6', '7', '8', '9']  0.000  value [0.000, 0.000]  prompt [0.000, 0.000]  crossed [0.000, 0.000]
+r17:afit6_wrong8       cells  58 seeds ['5', '6', '7', '8', '9']  0.002  value [0.000, 0.005]  prompt [0.000, 0.005]  crossed [0.000, 0.009]
+r17:afit9_helix        cells  58 seeds ['5', '6', '7', '8', '9']  0.682  value [0.585, 0.772]  prompt [0.655, 0.710]  crossed [0.581, 0.776]
+r17:afit9_lookup       cells  58 seeds ['5', '6', '7', '8', '9']  0.980  value [0.965, 0.992]  prompt [0.964, 0.992]  crossed [0.954, 0.996]
+## olmo-r17: paired differences (matched on seed, pair, prompt)
+r17:afit6_auto8 - r17:afit6_cent         cells  58  -0.005  value [-0.012, +0.000]  prompt [-0.014, +0.001]  crossed [-0.019, +0.004]
+r17:afit6_auto8 - r17:afit6_spline       cells  58  +0.988  value [+0.979, +0.996]  prompt [+0.978, +0.997]  crossed [+0.971, +0.998]
+r17:afit6_auto8 - r17:afit6_wrong8       cells  58  +0.986  value [+0.976, +0.995]  prompt [+0.974, +0.997]  crossed [+0.966, +0.998]
+r17:afit6_auto8 - r17:afit9_helix        cells  58  +0.306  value [+0.215, +0.397]  prompt [+0.282, +0.332]  crossed [+0.210, +0.405]
+r17:afit6_auto8 - r17:afit9_lookup       cells  58  +0.009  value [+0.000, +0.019]  prompt [+0.003, +0.015]  crossed [+0.000, +0.024]
+## olmo-r17: chimera sweeps (deciding steps: c != n); per-prompt indicators, CIs as above
+-- r17:afit9_allp: steps 1740, deciding 381
+   deciding share n: 0.849  value [0.754, 0.925]  prompt [0.830, 0.866]  crossed [0.749, 0.929]
+   deciding share c: 0.098  value [0.038, 0.179]  prompt [0.086, 0.109]  crossed [0.037, 0.182]
+   deciding paired n - c: +0.751  value [+0.580, +0.877]  prompt [+0.723, +0.780]  crossed [+0.579, +0.882]
+   all steps share u: 0.967  value [0.948, 0.982]  prompt [0.957, 0.974]  crossed [0.946, 0.984]
+   all steps share n: 0.818  value [0.784, 0.850]  prompt [0.799, 0.836]  crossed [0.778, 0.856]
+   all steps share b: 0.162  value [0.146, 0.181]  prompt [0.158, 0.164]  crossed [0.145, 0.181]
+   B4 mean output - v1 by (u2-u1) mod 10 = 1..4: +0.55 -0.10 -0.99 -2.77 | 6..9: -1.72 -1.97 -1.46 -0.96
+-- r17:afit9_unit: steps 1740, deciding 381
+   deciding share n: 0.841  value [0.733, 0.926]  prompt [0.822, 0.860]  crossed [0.731, 0.930]
+   deciding share c: 0.098  value [0.036, 0.182]  prompt [0.086, 0.109]  crossed [0.035, 0.181]
+   deciding paired n - c: +0.744  value [+0.568, +0.879]  prompt [+0.715, +0.772]  crossed [+0.563, +0.881]
+   all steps share u: 0.963  value [0.939, 0.980]  prompt [0.953, 0.970]  crossed [0.937, 0.983]
+   all steps share n: 0.815  value [0.780, 0.849]  prompt [0.795, 0.834]  crossed [0.775, 0.856]
+   all steps share b: 0.158  value [0.143, 0.178]  prompt [0.154, 0.162]  crossed [0.143, 0.179]
+   B4 mean output - v1 by (u2-u1) mod 10 = 1..4: +0.55 -0.07 -1.27 -2.63 | 6..9: -1.64 -2.17 -1.50 -1.04

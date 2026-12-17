@@ -1,0 +1,60 @@
+
+== ages: 58 cells, seeds [5, 6, 7, 8, 9]
+  chord     exact 0.000 [0.000, 0.000]  snap 0.998 [0.991, 1.000]  mean p(h) 0.031  median |z - cent|/gap 0.66
+  spline    exact 0.000 [0.000, 0.000]  snap 0.999 [0.994, 1.000]  mean p(h) 0.024  median |z - cent|/gap 0.82
+  hats      exact 0.011 [0.001, 0.027]  snap 0.520 [0.422, 0.615]  mean p(h) 0.038  median |z - cent|/gap 0.67
+  auto8     exact 0.902 [0.849, 0.945]  snap 0.029 [0.006, 0.064]  mean p(h) 0.309  median |z - cent|/gap 0.41
+  pbgeo     exact 0.000 [0.000, 0.000]  snap 0.998 [0.991, 1.000]  mean p(h) 0.022  median |z - cent|/gap 0.95
+  pbspl     exact 0.000 [0.000, 0.000]  snap 1.000 [1.000, 1.000]  mean p(h) 0.018  median |z - cent|/gap 1.15
+  pbpath    exact 0.000 [0.000, 0.000]  snap 0.999 [0.994, 1.000]  mean p(h) 0.023  median |z - cent|/gap 1.09
+  fwhats    exact 0.010 [0.002, 0.022]  snap 0.457 [0.364, 0.549]  mean p(h) 0.037  median |z - cent|/gap 0.78
+  fwauto8   exact 0.853 [0.783, 0.915]  snap 0.030 [0.008, 0.065]  mean p(h) 0.294  median |z - cent|/gap 0.52
+  pboracle  exact 0.975 [0.942, 0.997]  snap 0.020 [0.001, 0.052]  mean p(h) 0.477  median |z - cent|/gap 1.01
+  cent      exact 0.969 [0.933, 0.994]  snap 0.027 [0.003, 0.062]  mean p(h) 0.478  median |z - cent|/gap 0.00
+  paired differences (exact, crossed CI):
+    pbgeo - spline: +0.000 [+0.000, +0.000]
+    pbspl - spline: +0.000 [+0.000, +0.000]
+    pbpath - spline: +0.000 [+0.000, +0.000]
+    fwhats - hats: -0.001 [-0.012, +0.009]
+    fwauto8 - auto8: -0.048 [-0.096, -0.010]
+    fwhats - spline: +0.010 [+0.002, +0.022]
+    auto8 - spline: +0.902 [+0.849, +0.945]
+    pbgeo - auto8: -0.902 [-0.945, -0.849]
+    pboracle - spline: +0.975 [+0.942, +0.997]
+  target mass on h (mean over cells x prompts): pbgeo 0.021 pbspl 0.017 pboracle 0.478
+  loss pbgeo: median start 0.0587 -> end 0.0051
+  loss pbspl: median start 0.0369 -> end 0.0104
+  loss pboracle: median start 1.5426 -> end 0.0129
+  loss pbpath: median start 0.1083 -> end 0.0788
+  Fisher-geodesic path: mean p(h) per point 0.014 0.018 0.020 0.022 0.023 0.023 0.022 0.019 0.016; mean per-cell max 0.023
+  gate (cent exact >= .80): PASS
+
+== months: 65 cells, seeds [0, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  chord     exact 0.000 [0.000, 0.000]  snap 0.907 [0.843, 0.961]  mean p(h) 0.031  median |z - cent|/gap 0.72
+  spline    exact 0.000 [0.000, 0.000]  snap 0.972 [0.942, 0.995]  mean p(h) 0.026  median |z - cent|/gap 0.94
+  hats      exact 0.014 [0.002, 0.034]  snap 0.298 [0.212, 0.389]  mean p(h) 0.026  median |z - cent|/gap 0.66
+  auto8     exact 0.015 [0.002, 0.036]  snap 0.320 [0.232, 0.410]  mean p(h) 0.028  median |z - cent|/gap 0.67
+  pbgeo     exact 0.000 [0.000, 0.000]  snap 0.959 [0.919, 0.989]  mean p(h) 0.017  median |z - cent|/gap 1.20
+  pbspl     exact 0.000 [0.000, 0.000]  snap 0.981 [0.955, 0.998]  mean p(h) 0.015  median |z - cent|/gap 1.48
+  pbpath    exact 0.000 [0.000, 0.000]  snap 0.970 [0.940, 0.994]  mean p(h) 0.018  median |z - cent|/gap 1.24
+  fwhats    exact 0.005 [0.000, 0.016]  snap 0.237 [0.159, 0.321]  mean p(h) 0.008  median |z - cent|/gap 1.32
+  fwauto8   exact 0.004 [0.000, 0.012]  snap 0.267 [0.187, 0.362]  mean p(h) 0.011  median |z - cent|/gap 1.29
+  pboracle  exact 0.830 [0.761, 0.892]  snap 0.057 [0.021, 0.107]  mean p(h) 0.410  median |z - cent|/gap 1.28
+  cent      exact 0.815 [0.743, 0.880]  snap 0.059 [0.024, 0.109]  mean p(h) 0.411  median |z - cent|/gap 0.00
+  paired differences (exact, crossed CI):
+    pbgeo - spline: +0.000 [+0.000, +0.000]
+    pbspl - spline: +0.000 [+0.000, +0.000]
+    pbpath - spline: +0.000 [+0.000, +0.000]
+    fwhats - hats: -0.010 [-0.029, +0.005]
+    fwauto8 - auto8: -0.012 [-0.032, +0.002]
+    fwhats - spline: +0.005 [+0.000, +0.016]
+    auto8 - spline: +0.015 [+0.002, +0.036]
+    pbgeo - auto8: -0.015 [-0.036, -0.002]
+    pboracle - spline: +0.830 [+0.761, +0.892]
+  target mass on h (mean over cells x prompts): pbgeo 0.017 pbspl 0.015 pboracle 0.410
+  loss pbgeo: median start 0.0585 -> end 0.0022
+  loss pbspl: median start 0.0645 -> end 0.0054
+  loss pboracle: median start 1.2342 -> end 0.0091
+  loss pbpath: median start 0.1109 -> end 0.0756
+  Fisher-geodesic path: mean p(h) per point 0.011 0.013 0.015 0.017 0.018 0.018 0.018 0.017 0.015; mean per-cell max 0.019
+  gate (cent exact >= .80): PASS

@@ -1,0 +1,29 @@
+## phi4-p4: exact held-out at the middle step
+fx3:afit11_dec         cells  38 seeds ['5', '6', '7']  0.630  value [0.536, 0.717]  prompt [0.561, 0.692]  crossed [0.514, 0.748]
+fx3:afit11_lklong      cells  38 seeds ['5', '6', '7']  0.806  value [0.721, 0.873]  prompt [0.724, 0.862]  crossed [0.691, 0.902]
+fx3:afit6_auto8        cells  38 seeds ['5', '6', '7']  0.799  value [0.734, 0.854]  prompt [0.719, 0.855]  crossed [0.696, 0.889]
+fx3:afit6_cent         cells  38 seeds ['5', '6', '7']  0.910  value [0.856, 0.946]  prompt [0.834, 0.952]  crossed [0.814, 0.979]
+fx3:afit6_spline       cells  38 seeds ['5', '6', '7']  0.005  value [0.000, 0.011]  prompt [0.000, 0.010]  crossed [0.000, 0.017]
+fx3:afit6_wrong8       cells  38 seeds ['5', '6', '7']  0.013  value [0.005, 0.022]  prompt [0.005, 0.021]  crossed [0.002, 0.030]
+fx3:afit9_helix        cells  38 seeds ['5', '6', '7']  0.229  value [0.147, 0.316]  prompt [0.189, 0.265]  crossed [0.139, 0.329]
+fx3:afit9_lookup       cells  38 seeds ['5', '6', '7']  0.635  value [0.532, 0.731]  prompt [0.562, 0.692]  crossed [0.515, 0.748]
+## phi4-p4: paired differences (matched on seed, pair, prompt)
+fx3:afit6_auto8 - fx3:afit11_dec         cells  38  +0.169  value [+0.097, +0.250]  prompt [+0.140, +0.199]  crossed [+0.090, +0.264]
+fx3:afit6_auto8 - fx3:afit11_lklong      cells  38  -0.007  value [-0.042, +0.031]  prompt [-0.020, +0.007]  crossed [-0.047, +0.037]
+fx3:afit6_auto8 - fx3:afit6_cent         cells  38  -0.110  value [-0.155, -0.072]  prompt [-0.133, -0.089]  crossed [-0.168, -0.061]
+fx3:afit6_auto8 - fx3:afit6_spline       cells  38  +0.794  value [+0.721, +0.853]  prompt [+0.710, +0.852]  crossed [+0.682, +0.890]
+fx3:afit6_auto8 - fx3:afit6_wrong8       cells  38  +0.786  value [+0.716, +0.844]  prompt [+0.701, +0.847]  crossed [+0.674, +0.877]
+fx3:afit6_auto8 - fx3:afit9_helix        cells  38  +0.571  value [+0.488, +0.651]  prompt [+0.512, +0.617]  crossed [+0.469, +0.676]
+fx3:afit6_auto8 - fx3:afit9_lookup       cells  38  +0.164  value [+0.092, +0.245]  prompt [+0.138, +0.191]  crossed [+0.084, +0.256]
+fx3:afit11_lklong - fx3:afit9_lookup  cells  38  +0.171  value [+0.097, +0.253]  prompt [+0.141, +0.202]  crossed [+0.090, +0.267]
+fx3:afit11_dec - fx3:afit9_lookup  cells  38  -0.005  value [-0.024, +0.016]  prompt [-0.018, +0.007]  crossed [-0.034, +0.023]
+fx3:afit9_lookup - fx3:afit9_helix  cells  38  +0.406  value [+0.279, +0.529]  prompt [+0.362, +0.449]  crossed [+0.270, +0.541]
+## phi4-p4: chimera sweeps (deciding steps: c != n); per-prompt indicators, CIs as above
+-- fx3:afit9_unit: steps 1140, deciding 262
+   deciding share n: 0.668  value [0.551, 0.776]  prompt [0.616, 0.713]  crossed [0.538, 0.787]
+   deciding share c: 0.086  value [0.026, 0.172]  prompt [0.073, 0.098]  crossed [0.026, 0.172]
+   deciding paired n - c: +0.582  value [+0.408, +0.732]  prompt [+0.530, +0.625]  crossed [+0.401, +0.746]
+   all steps share u: 0.763  value [0.701, 0.820]  prompt [0.714, 0.794]  crossed [0.684, 0.832]
+   all steps share n: 0.691  value [0.635, 0.744]  prompt [0.641, 0.725]  crossed [0.616, 0.759]
+   all steps share b: 0.096  value [0.085, 0.107]  prompt [0.088, 0.102]  crossed [0.083, 0.109]
+   B4 mean output - v1 by (u2-u1) mod 10 = 1..4: +0.21 -1.02 -1.60 -3.30 | 6..9: -4.85 -4.01 -3.08 -1.34
