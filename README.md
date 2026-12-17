@@ -1,6 +1,6 @@
 # Steering to held-out classes with Manifold Steering
 
-Follow-up experiments on *Manifold Steering* (Wurgaft et al., [arXiv 2605.05115](https://arxiv.org/abs/2605.05115)), done as a course project for COMP 640 at Rice University (Fall 2026). Most experiments use the authors' code, [causalab](https://github.com/goodfire-ai/causalab) (branch `manifold_steering`, commit `1b6f43a`). Some use my own re-implementation of the intervention, which is marked "own" below.
+Follow-up experiments on *Manifold Steering* (Wurgaft et al., [arXiv 2605.05115](https://arxiv.org/abs/2605.05115)). Most experiments use the authors' code, [causalab](https://github.com/goodfire-ai/causalab) (branch `manifold_steering`, commit `1b6f43a`). Some use my own re-implementation of the intervention, which is marked "own" below.
 
 The question: the paper fits a curve (a spline) through class centroids in a PCA subspace of the residual stream and steers along it. What happens when you steer to a class the curve was **not** fitted on?
 
@@ -157,7 +157,7 @@ All papers below were found and read, in full or in part, while checking prior w
 - Benjamin Heinzerling, Kentaro Inui (2026). Linear? Representation? Hypothesis? arXiv:2612.06321. https://arxiv.org/abs/2612.06321
 ## Acknowledgments
 
-Thanks to Daniel Wurgaft and co-authors for releasing [causalab](https://github.com/goodfire-ai/causalab) with the configurations behind their paper. Most experiments here run on top of it. This work started as a course project for COMP 640 at Rice University.
+Thanks to Daniel Wurgaft and co-authors for releasing [causalab](https://github.com/goodfire-ai/causalab) with the configurations behind their paper. Most experiments here run on top of it.
 
 ## Citation
 
